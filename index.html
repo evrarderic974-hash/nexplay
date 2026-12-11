@@ -1,0 +1,94 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="NexPlay — découvre tes prochains jeux préférés.">
+  <meta name="theme-color" content="#090914">
+  <title>NexPlay — Play Beyond</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="NexPlay accueil">NEX<span>PLAY</span><i>.</i></a>
+    <nav aria-label="Navigation principale">
+      <a href="#games">Jeux</a>
+      <a href="#categories">Catégories</a>
+      <a href="#about">À propos</a>
+    </nav>
+    <a class="header-cta" href="#games">Jouer <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-glow"></div>
+      <p class="eyebrow"><span class="pulse"></span> TON NOUVEL UNIVERS GAMING</p>
+      <h1>PLAY <span>BEYOND.</span></h1>
+      <p class="hero-copy">Découvre ton prochain jeu préféré.<br>Une sélection de jeux accessibles directement dans ton navigateur.</p>
+      <a class="primary-btn" href="#games">Explorer les jeux <span>→</span></a>
+      <div class="hero-note">GRATUIT · SANS TÉLÉCHARGEMENT · SUR NAVIGATEUR</div>
+    </section>
+
+    <section class="section" id="categories">
+      <div class="section-heading">
+        <div><p class="eyebrow">CHOISIS TON UNIVERS</p><h2>Explore les <span>catégories</span></h2></div>
+      </div>
+      <div class="category-list" role="group" aria-label="Filtrer par catégorie">
+        <button class="filter active" data-filter="all">Tous les jeux</button>
+        <button class="filter" data-filter="action">Action</button>
+        <button class="filter" data-filter="racing">Course</button>
+        <button class="filter" data-filter="sports">Sport</button>
+        <button class="filter" data-filter="puzzle">Réflexion</button>
+        <button class="filter" data-filter="arcade">Arcade</button>
+      </div>
+    </section>
+
+    <section class="section games-section" id="games">
+      <div class="section-heading games-heading">
+        <div><p class="eyebrow">À TOI DE JOUER</p><h2>Jeux <span>à découvrir</span></h2></div>
+        <label class="search-wrap">
+          <span aria-hidden="true">⌕</span>
+          <input id="game-search" type="search" placeholder="Rechercher un jeu..." aria-label="Rechercher un jeu">
+        </label>
+      </div>
+      <div class="game-grid" id="game-grid">
+        <article class="game-card" data-category="action" data-title="Neon Runner">
+          <div class="game-art art-purple"><span class="art-symbol">ϟ</span><span class="art-tag">ACTION</span></div>
+          <div class="game-info"><div><h3>Neon Runner</h3><p>Vitesse et réflexes</p></div><span class="game-arrow">↗</span></div>
+        </article>
+        <article class="game-card" data-category="racing" data-title="Turbo Drift">
+          <div class="game-art art-blue"><span class="art-symbol">◈</span><span class="art-tag">COURSE</span></div>
+          <div class="game-info"><div><h3>Turbo Drift</h3><p>Prends le virage</p></div><span class="game-arrow">↗</span></div>
+        </article>
+        <article class="game-card" data-category="sports" data-title="Street Goal">
+          <div class="game-art art-green"><span class="art-symbol">◎</span><span class="art-tag">SPORT</span></div>
+          <div class="game-info"><div><h3>Street Goal</h3><p>Vise juste</p></div><span class="game-arrow">↗</span></div>
+        </article>
+        <article class="game-card" data-category="puzzle" data-title="Mind Shift">
+          <div class="game-art art-pink"><span class="art-symbol">✳</span><span class="art-tag">RÉFLEXION</span></div>
+          <div class="game-info"><div><h3>Mind Shift</h3><p>Fais travailler ton esprit</p></div><span class="game-arrow">↗</span></div>
+        </article>
+        <article class="game-card" data-category="arcade" data-title="Pixel Blast">
+          <div class="game-art art-orange"><span class="art-symbol">✦</span><span class="art-tag">ARCADE</span></div>
+          <div class="game-info"><div><h3>Pixel Blast</h3><p>Un défi express</p></div><span class="game-arrow">↗</span></div>
+        </article>
+        <article class="game-card" data-category="action" data-title="Shadow Quest">
+          <div class="game-art art-red"><span class="art-symbol">⬡</span><span class="art-tag">ACTION</span></div>
+          <div class="game-info"><div><h3>Shadow Quest</h3><p>Explore et relève le défi</p></div><span class="game-arrow">↗</span></div>
+        </article>
+      </div>
+      <p class="empty-state" id="empty-state" hidden>Aucun jeu ne correspond à ta recherche.</p>
+      <p class="demo-note">Aperçu de démonstration : ces cartes ne lancent pas encore de vrais jeux.</p>
+    </section>
+
+    <section class="about" id="about">
+      <p class="eyebrow">BIENVENUE CHEZ NEXPLAY</p>
+      <h2>Le jeu commence <span>ici.</span></h2>
+      <p>NexPlay est un projet indépendant en construction. Notre objectif : réunir des jeux accessibles, une navigation simple et une expérience agréable.</p>
+    </section>
+  </main>
+
+  <footer><a class="brand footer-brand" href="#">NEX<span>PLAY</span><i>.</i></a><p>© <span id="year"></span> NexPlay · Projet en construction</p></footer>
+</body>
+</html>
